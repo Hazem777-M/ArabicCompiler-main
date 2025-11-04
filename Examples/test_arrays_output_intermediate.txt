@@ -1,0 +1,41 @@
+الكود الوسيط المولد:
+====================
+
+  0: LOAD t0, 10
+  1: LOAD t1, 0
+  2: STORE_INDEXED أرقام[t1], t0
+  3: LOAD t2, 20
+  4: LOAD t3, 1
+  5: STORE_INDEXED أرقام[t3], t2
+  6: LOAD t4, 30
+  7: LOAD t5, 2
+  8: STORE_INDEXED أرقام[t5], t4
+  9: LOAD t6, 40
+ 10: LOAD t7, 3
+ 11: STORE_INDEXED أرقام[t7], t6
+ 12: LOAD t8, 50
+ 13: LOAD t9, 4
+ 14: STORE_INDEXED أرقام[t9], t8
+ 15: PRINT STRING, str_0
+ 16: LOAD t10, 0
+ 17: LOAD_INDEXED t11, أرقام[t10]
+ 18: PRINT VALUE, t11
+ 19: PRINT STRING, str_1
+ 20: LOAD t12, 1
+ 21: LOAD_INDEXED t13, أرقام[t12]
+ 22: PRINT VALUE, t13
+ 23: PRINT STRING, str_2
+ 24: LOAD t14, 4
+ 25: LOAD_INDEXED t15, أرقام[t14]
+ 26: PRINT VALUE, t15
+ 27: HALT
+
+جدول الرموز:
+============
+أرقام : array:int:5
+
+السلاسل النصية:
+==============
+str_0: "القيمة الأولى: "
+str_1: "القيمة الثانية: "
+str_2: "القيمة الأخيرة: "

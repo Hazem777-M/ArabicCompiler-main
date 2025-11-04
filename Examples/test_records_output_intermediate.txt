@@ -1,0 +1,28 @@
+الكود الوسيط المولد:
+====================
+
+  0: LOAD t0, str_0
+  1: STORE موظف.الاسم, t0
+  2: LOAD t1, 30
+  3: STORE موظف.العمر, t1
+  4: LOAD t2, 5000.50
+  5: STORE موظف.الراتب, t2
+  6: PRINT STRING, str_1
+  7: PRINT VARIABLE, موظف.الاسم
+  8: PRINT STRING, str_2
+  9: PRINT VARIABLE, موظف.العمر
+ 10: PRINT STRING, str_3
+ 11: PRINT VARIABLE, موظف.الراتب
+ 12: HALT
+
+جدول الرموز:
+============
+موظف : primitive:int
+الشخص : record:struct_الشخص
+
+السلاسل النصية:
+==============
+str_0: "أحمد"
+str_1: "الاسم: "
+str_2: "العمر: "
+str_3: "الراتب: "

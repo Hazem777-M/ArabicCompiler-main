@@ -1,0 +1,54 @@
+الكود الوسيط المولد:
+====================
+
+  0: LOAD t0, 15
+  1: STORE رقم1, t0
+  2: LOAD t1, 3
+  3: STORE رقم2, t1
+  4: LOAD t2, 0
+  5: STORE ناتج, t2
+  6: LOAD t3, رقم1
+  7: LOAD t4, رقم2
+  8: ADD t5, t3, t4
+  9: STORE ناتج, t5
+ 10: PRINT STRING, str_0
+ 11: PRINT VARIABLE, ناتج
+ 12: LOAD t6, رقم1
+ 13: LOAD t7, رقم2
+ 14: SUB t8, t6, t7
+ 15: STORE ناتج, t8
+ 16: PRINT STRING, str_1
+ 17: PRINT VARIABLE, ناتج
+ 18: LOAD t9, رقم1
+ 19: LOAD t10, رقم2
+ 20: MUL t11, t9, t10
+ 21: STORE ناتج, t11
+ 22: PRINT STRING, str_2
+ 23: PRINT VARIABLE, ناتج
+ 24: LOAD t12, رقم1
+ 25: LOAD t13, رقم2
+ 26: DIV t14, t12, t13
+ 27: STORE ناتج, t14
+ 28: PRINT STRING, str_3
+ 29: PRINT VARIABLE, ناتج
+ 30: LOAD t15, رقم1
+ 31: LOAD t16, رقم2
+ 32: MOD t17, t15, t16
+ 33: STORE ناتج, t17
+ 34: PRINT STRING, str_4
+ 35: PRINT VARIABLE, ناتج
+ 36: HALT
+
+جدول الرموز:
+============
+رقم1 : primitive:int
+رقم2 : primitive:int
+ناتج : primitive:int
+
+السلاسل النصية:
+==============
+str_0: "الجمع: "
+str_1: "الطرح: "
+str_2: "الضرب: "
+str_3: "القسمة: "
+str_4: "الباقي: "

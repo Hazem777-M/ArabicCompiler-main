@@ -1,0 +1,40 @@
+الكود الوسيط المولد:
+====================
+
+  0: LOAD t0, 0
+  1: STORE المجموع, t0
+  2: LOAD t1, 1
+  3: STORE العداد, t1
+  4: L0:
+  5: LOAD t2, العداد
+  6: LOAD t3, 10
+  7: LOAD t4, 0
+  8: CMP t2, t3
+  9: JLE L2
+ 10: JMP L3
+ 11: L2:
+ 12: LOAD t4, 1
+ 13: L3:
+ 14: JZ t4, L1
+ 15: LOAD t5, المجموع
+ 16: LOAD t6, العداد
+ 17: ADD t7, t5, t6
+ 18: STORE المجموع, t7
+ 19: LOAD t8, العداد
+ 20: LOAD t9, 1
+ 21: ADD t10, t8, t9
+ 22: STORE العداد, t10
+ 23: JMP L0
+ 24: L1:
+ 25: PRINT STRING, str_0
+ 26: PRINT VARIABLE, المجموع
+ 27: HALT
+
+جدول الرموز:
+============
+العداد : primitive:int
+المجموع : primitive:int
+
+السلاسل النصية:
+==============
+str_0: "مجموع الأعداد من 1 إلى 10 هو: "

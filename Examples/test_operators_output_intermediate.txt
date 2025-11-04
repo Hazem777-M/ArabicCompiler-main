@@ -1,0 +1,149 @@
+الكود الوسيط المولد:
+====================
+
+  0: LOAD t0, 10
+  1: STORE أ, t0
+  2: LOAD t1, 3
+  3: STORE ب, t1
+  4: LOAD t2, 0
+  5: STORE ناتج, t2
+  6: PRINT STRING, str_0
+  7: LOAD t3, أ
+  8: LOAD t4, ب
+  9: ADD t5, t3, t4
+ 10: STORE ناتج, t5
+ 11: PRINT STRING, str_1
+ 12: PRINT VARIABLE, ناتج
+ 13: LOAD t6, أ
+ 14: LOAD t7, ب
+ 15: SUB t8, t6, t7
+ 16: STORE ناتج, t8
+ 17: PRINT STRING, str_2
+ 18: PRINT VARIABLE, ناتج
+ 19: LOAD t9, أ
+ 20: LOAD t10, ب
+ 21: MUL t11, t9, t10
+ 22: STORE ناتج, t11
+ 23: PRINT STRING, str_3
+ 24: PRINT VARIABLE, ناتج
+ 25: LOAD t12, أ
+ 26: LOAD t13, ب
+ 27: DIV t14, t12, t13
+ 28: STORE ناتج, t14
+ 29: PRINT STRING, str_4
+ 30: PRINT VARIABLE, ناتج
+ 31: LOAD t15, أ
+ 32: LOAD t16, ب
+ 33: MOD t17, t15, t16
+ 34: STORE ناتج, t17
+ 35: PRINT STRING, str_5
+ 36: PRINT VARIABLE, ناتج
+ 37: PRINT STRING, str_6
+ 38: LOAD t18, أ
+ 39: LOAD t19, ب
+ 40: LOAD t20, 0
+ 41: CMP t18, t19
+ 42: JG L2
+ 43: JMP L3
+ 44: L2:
+ 45: LOAD t20, 1
+ 46: L3:
+ 47: JZ t20, L0
+ 48: PRINT STRING, str_7
+ 49: JMP L1
+ 50: L0:
+ 51: PRINT STRING, str_8
+ 52: L1:
+ 53: LOAD t21, أ
+ 54: LOAD t22, 10
+ 55: LOAD t23, 0
+ 56: CMP t21, t22
+ 57: JE L6
+ 58: JMP L7
+ 59: L6:
+ 60: LOAD t23, 1
+ 61: L7:
+ 62: JZ t23, L4
+ 63: PRINT STRING, str_9
+ 64: L4:
+ 65: LOAD t24, أ
+ 66: LOAD t25, ب
+ 67: LOAD t26, 0
+ 68: CMP t24, t25
+ 69: JNE L10
+ 70: JMP L11
+ 71: L10:
+ 72: LOAD t26, 1
+ 73: L11:
+ 74: JZ t26, L8
+ 75: PRINT STRING, str_10
+ 76: L8:
+ 77: PRINT STRING, str_11
+ 78: LOAD t27, أ
+ 79: LOAD t28, 5
+ 80: LOAD t29, ب
+ 81: AND t30, t28, t29
+ 82: LOAD t31, 0
+ 83: CMP t27, t30
+ 84: JG L14
+ 85: JMP L15
+ 86: L14:
+ 87: LOAD t31, 1
+ 88: L15:
+ 89: LOAD t32, 5
+ 90: LOAD t33, 0
+ 91: CMP t31, t32
+ 92: JL L16
+ 93: JMP L17
+ 94: L16:
+ 95: LOAD t33, 1
+ 96: L17:
+ 97: JZ t33, L12
+ 98: PRINT STRING, str_12
+ 99: L12:
+100: LOAD t34, أ
+101: LOAD t35, 15
+102: LOAD t36, ب
+103: OR t37, t35, t36
+104: LOAD t38, 0
+105: CMP t34, t37
+106: JG L20
+107: JMP L21
+108: L20:
+109: LOAD t38, 1
+110: L21:
+111: LOAD t39, 5
+112: LOAD t40, 0
+113: CMP t38, t39
+114: JL L22
+115: JMP L23
+116: L22:
+117: LOAD t40, 1
+118: L23:
+119: JZ t40, L18
+120: PRINT STRING, str_13
+121: L18:
+122: HALT
+
+جدول الرموز:
+============
+أ : primitive:int
+ب : primitive:int
+ناتج : primitive:int
+
+السلاسل النصية:
+==============
+str_0: "=== عوامل حسابية ==="
+str_1: "الجمع: "
+str_2: "الطرح: "
+str_3: "الضرب: "
+str_4: "القسمة: "
+str_5: "الباقي: "
+str_6: "=== عوامل المقارنة ==="
+str_7: "أ أكبر من ب"
+str_8: "أ ليس أكبر من ب"
+str_9: "أ يساوي 10"
+str_10: "أ لا يساوي ب"
+str_11: "=== عوامل منطقية ==="
+str_12: "كلا الشرطين صحيح"
+str_13: "أحد الشرطين صحيح"

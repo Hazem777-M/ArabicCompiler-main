@@ -1,0 +1,29 @@
+الكود الوسيط المولد:
+====================
+
+  0: LOAD t0, 1
+  1: STORE عداد, t0
+  2: L0:
+  3: LOAD t1, عداد
+  4: LOAD t2, 5
+  5: CMP t1, t2
+  6: JG L1
+  7: PRINT STRING, str_0
+  8: PRINT VARIABLE, عداد
+  9: LOAD t3, 1
+ 10: LOAD t1, عداد
+ 11: ADD t4, t1, t3
+ 12: STORE عداد, t4
+ 13: JMP L0
+ 14: L1:
+ 15: PRINT STRING, str_1
+ 16: HALT
+
+جدول الرموز:
+============
+عداد : primitive:int
+
+السلاسل النصية:
+==============
+str_0: "الرقم هو: "
+str_1: "انتهت الحلقة"
